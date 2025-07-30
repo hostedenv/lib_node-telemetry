@@ -1,6 +1,6 @@
 {
   "name": "@hostedenv/lib_node-telemetry",
-  "version": "1.0.1",
+  "version": "1.0.2-pre.1753897422",
   "description": "Telemetry library for NodeJs applications using OpenTelemetry",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -47,7 +47,7 @@
     "@commitlint/cli": "^19.8.1",
     "@commitlint/config-conventional": "^19.8.1",
     "@types/jest": "^29.5.3",
-    "@types/node": "^20.4.5",
+    "@types/node": "^22.0.0",
     "@typescript-eslint/eslint-plugin": "^6.2.0",
     "@typescript-eslint/parser": "^6.2.0",
     "eslint": "^8.46.0",
