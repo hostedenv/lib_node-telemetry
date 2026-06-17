@@ -1,6 +1,6 @@
 {
   "name": "@hostedenv/lib_node-telemetry",
-  "version": "1.0.1",
+  "version": "1.0.2-pre.1781690375",
   "description": "Telemetry library for NodeJs applications using OpenTelemetry",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
