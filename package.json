@@ -1,7 +1,7 @@
 {
   "name": "@hostedenv/lib_node-telemetry",
   "version": "1.0.1",
-  "description": "Telemetry library for NodeJs applications using OpenTelemetry",
+  "description": "OpenTelemetry bootstrap for Hostedenv Node.js services",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "scripts": {
@@ -30,18 +30,18 @@
     "type": "git",
     "url": "git+https://github.com/hostedenv/lib_node-telemetry.git"
   },
-  "license": "SEE LICENSE IN LICENSE",
+  "license": "MIT",
   "dependencies": {
-    "@opentelemetry/api": "^1.9.0",
-    "@opentelemetry/core": "^2.0.1",
+    "@opentelemetry/api": "^1.10.0",
+    "@opentelemetry/core": "^2.12.2",
     "@opentelemetry/exporter-metrics-otlp-grpc": "^0.203.0",
     "@opentelemetry/exporter-trace-otlp-grpc": "^0.203.0",
-    "@opentelemetry/resources": "^2.0.1",
-    "@opentelemetry/sdk-metrics": "^2.0.1",
+    "@opentelemetry/resources": "^2.12.2",
+    "@opentelemetry/sdk-metrics": "^2.12.2",
     "@opentelemetry/sdk-node": "^0.203.0",
-    "@opentelemetry/sdk-trace-base": "^2.0.1",
-    "@opentelemetry/sdk-trace-node": "^2.0.1",
-    "@opentelemetry/semantic-conventions": "^1.36.0"
+    "@opentelemetry/sdk-trace-base": "^2.12.2",
+    "@opentelemetry/sdk-trace-node": "^2.12.2",
+    "@opentelemetry/semantic-conventions": "^1.45.0"
   },
   "devDependencies": {
     "@commitlint/cli": "^19.8.1",

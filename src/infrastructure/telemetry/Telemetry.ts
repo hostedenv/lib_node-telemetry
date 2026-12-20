@@ -64,7 +64,9 @@ export class Telemetry implements ITelemetry {
       });
       const otlpProcessor = new BatchSpanProcessor(otlpTraceExporter);
       const spanProcessors = [otlpProcessor];
-      const sampler = new TraceIdRatioBasedSampler(config.tracesSamplingRate || 1.0);
+      const sampler = new TraceIdRatioBasedSampler(
+        config.tracesSamplingRate === undefined ? 1.0 : config.tracesSamplingRate,
+      );
       nodeSDKConfiguration.sampler = sampler;
       nodeSDKConfiguration.spanProcessors = spanProcessors;
       this.tracerProvider = new NodeTracerProvider({
